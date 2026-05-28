@@ -8,16 +8,15 @@ public class ReverseEachWordOfString {
     }
 
     private static void reverseEachWordOfString(String str) {
-        String[] words = str.split(" ");
-        String result="";
+        String[] wordArr = str.split(" ");
+        String result = "";
 
-        for (int i=0;i< words.length;i++){
-            String word = words[i];
+        for (String current : wordArr){
             String reverse = "";
-            for (char c:word.toCharArray()){
-                reverse = c+reverse;
+            for (char c:current.toCharArray()){
+                reverse = c + reverse;
             }
-            result = result + " " +reverse;
+            result = result +" "+ reverse;
         }
         System.out.println(result);
     }
